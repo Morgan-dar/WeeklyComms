@@ -10,23 +10,23 @@ from datetime import datetime, timedelta
 CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSKKcq07WVCePpVsrX-1pNn5PBiDHZoV3Svl0EHIEelISNHJCnvndvUrlxaa4SZRm1y7YnbIiWkUgaj/pub?output=csv" 
 
 # --- A. WORKSPACE UPDATE ---
-WORKSPACE_ARTICLE_URL = "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html"
-WORKSPACE_COURSE_NAME = "Chat Smarter, Work better..."
-WORKSPACE_COURSE_URL = "https://training.ceyx.app/{{ client_id }}/learn/courses/12/chat-smarter-work-better-mastering-google-chat-for-effective-communication"
+WORKSPACE_ARTICLE_URL = "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html"
+WORKSPACE_COURSE_NAME = "Unlocking Google Forms.."
+WORKSPACE_COURSE_URL = "https://training.ceyx.app/{{ client_id }}/learn/courses/27/how-to-use-google-forms"
 
 # --- B. NEW & TRENDING: MAIN COURSE ---
 TRENDING_MAIN_NAME = "Keep Work Moving: Living Docs, Project Hubs & Gemini Workflows"
 TRENDING_MAIN_URL = "https://training.ceyx.app/{{ client_id }}/learn/courses/232/keep-work-moving-living-docs-project-hubs-gemini-workflows"
 
 # --- C. NEW & TRENDING: SECONDARY COURSE 1 ---
-TRENDING_SUB1_NAME = "Master the Basics of Google Sheets"
-TRENDING_SUB1_DATETIME = "Mon 14th Dec @ 11:00"
-TRENDING_SUB1_URL = "https://training.ceyx.app/{{ client_id }}/learn/courses/5/master-the-basics-of-google-sheets/"
+TRENDING_SUB1_NAME = "Meeting the Future: A Guide to Google Meet"
+TRENDING_SUB1_DATETIME = "Wed 16th Dec @ 12:00"
+TRENDING_SUB1_URL = "https://training.ceyx.app/{{ client_id }}/learn/courses/14/meeting-the-future-a-guide-to-google-meet-for-seamless-virtual-collaboration"
 
 # --- D. NEW & TRENDING: SECONDARY COURSE 2 ---
-TRENDING_SUB2_NAME = "Gemini for Project Management: From Planning to Execution"
-TRENDING_SUB2_DATETIME = "Wed 16th Dec @ 14:00"
-TRENDING_SUB2_URL = "https://training.ceyx.app/{{ client_id }}/learn/courses/207/gemini-for-project-management-from-planning-to-execution"
+TRENDING_SUB2_NAME = "Learn Google Drive in 60 Minutes"
+TRENDING_SUB2_DATETIME = "Thu 17th Dec @ 11:00"
+TRENDING_SUB2_URL = "https://training.ceyx.app/{{ client_id }}/learn/courses/26/learn-google-drive-in-60-minutes"
 
 # --- E. CLIENT BANNERS ---
 CLIENTS = {
