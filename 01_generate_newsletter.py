@@ -15,8 +15,8 @@ WORKSPACE_COURSE_NAME = "Chat Smarter, Work better..."
 WORKSPACE_COURSE_URL = "https://training.ceyx.app/{{ client_id }}/learn/courses/12/chat-smarter-work-better-mastering-google-chat-for-effective-communication"
 
 # --- B. NEW & TRENDING: MAIN COURSE ---
-TRENDING_MAIN_NAME = "The Intelligent Archive: Mastering Gemini in Google Drive"
-TRENDING_MAIN_URL = "https://training.ceyx.app/{{ client_id }}/learn/courses/198/the-intelligent-archive-mastering-gemini-in-google-drive"
+TRENDING_MAIN_NAME = "Keep Work Moving: Living Docs, Project Hubs & Gemini Workflows"
+TRENDING_MAIN_URL = "https://training.ceyx.app/{{ client_id }}/learn/courses/232/keep-work-moving-living-docs-project-hubs-gemini-workflows"
 
 # --- C. NEW & TRENDING: SECONDARY COURSE 1 ---
 TRENDING_SUB1_NAME = "Master the Basics of Google Sheets"
